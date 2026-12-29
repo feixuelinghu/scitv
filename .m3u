@@ -109,28 +109,6 @@ http://192.168.50.1:8012/udp/239.94.2.1:5140
 http://192.168.50.1:8012/udp/239.94.2.2:5140
 #EXTINF:-1 tvg-id="收视导视" tvg-name="收视导视 " tvg-logo="https://github.com/feixuelinghu/feixue/raw/main/shoushidaoshi.png" group-title="四川",收视导视高清
 http://192.168.50.1:8012/udp/239.94.1.63:5140
-#EXTINF:-1 tvg-id="熊猫新闻" tvg-name="熊猫新闻" tvg-logo="https://github.com/feixuelinghu/feixue/raw/main/xmxw.png" group-title="四川",熊猫新闻高清
-http://192.168.50.1:8012/udp/239.94.1.3:5140	
-#EXTINF:-1 tvg-id="熊猫体娱" tvg-name="熊猫体娱" tvg-logo="https://github.com/feixuelinghu/feixue/raw/main/xmty.png" group-title="四川",熊猫体娱高清
-http://192.168.50.1:8012/udp/239.94.1.4:5140	
-#EXTINF:-1 tvg-id="熊猫少儿" tvg-name="熊猫少儿" tvg-logo="https://github.com/feixuelinghu/feixue/raw/main/xmse.png" group-title="四川",熊猫少儿高清	
-http://192.168.50.1:8012/udp/239.94.1.5:5140	
-#EXTINF:-1 tvg-id="熊猫影院" tvg-name="熊猫影院" tvg-logo="https://github.com/feixuelinghu/feixue/raw/main/xmyy.png" group-title="四川",熊猫影院高清	
-http://192.168.50.1:8012/udp/239.94.1.6:5140		
-#EXTINF:-1 tvg-id="云看熊猫" tvg-name="云看熊猫" tvg-logo="https://github.com/feixuelinghu/feixue/raw/main/YKXM.png" group-title="四川",云看熊猫	
-http://192.168.50.1:8012/udp/239.94.1.7:5140	
-#EXTINF:-1 tvg-id="金熊猫卡通" tvg-name="金熊猫卡通" tvg-logo="https://github.com/feixuelinghu/feixue/raw/main/jxmkt.png" group-title="四川",金熊猫卡通高清	
-http://192.168.50.1:8012/udp/239.94.1.8:5140                                                                                                                                                           
-#EXTINF:-1 tvg-id="熊猫爱生活" tvg-name="熊猫爱生活" tvg-logo="https://github.com/feixuelinghu/feixue/raw/main/xmash.png" group-title="四川",熊猫爱生活高清 
-http://192.168.50.1:8012/udp/239.94.1.11:5140
-#EXTINF:-1 tvg-id="大爱四川" tvg-name="大爱四川" tvg-logo="https://github.com/feixuelinghu/feixue/raw/main/DASC.png" group-title="四川",大爱四川高清
-http://192.168.50.1:8012/udp/239.94.1.12:5140
-#EXTINF:-1 tvg-id="大爱旅游" tvg-name="大爱旅游" tvg-logo="https://github.com/feixuelinghu/feixue/raw/main/DALY.png" group-title="四川",大爱旅游高清
-http://192.168.50.1:8012/udp/239.94.1.13:5140
-#EXTINF:-1 tvg-id="大爱生活" tvg-name="大爱生活" tvg-logo="https://github.com/feixuelinghu/feixue/raw/main/DASH.png" group-title="四川",大爱生活高清
-http://192.168.50.1:8012/udp/239.94.1.14:5140
-#EXTINF:-1 tvg-id="大爱时尚" tvg-name="大爱时尚" tvg-logo="https://github.com/feixuelinghu/feixue/raw/main/DASS.png" group-title="四川",大爱时尚高清
-http://192.168.50.1:8012/udp/239.94.1.15:5140
 #EXTINF:-1 tvg-id="141" tvg-name="凤凰中文" tvg-logo="https://github.com/feixuelinghu/feixue/raw/main/Phoenix1.png" group-title="香港",凤凰卫视中文台
 http://192.168.50.1:8012/udp/239.94.2.51:5140
 #EXTINF:-1 tvg-id="142" tvg-name="凤凰资讯" tvg-logo="https://github.com/feixuelinghu/feixue/raw/main/Phoenix2.png" group-title="香港",凤凰卫视资讯台
@@ -327,14 +305,8 @@ http://192.168.50.1:8012/udp/239.94.1.163:5140
 http://192.168.50.1:8012/udp/239.94.1.168:5140
 #EXTINF:-1 tvg-id="中国天气" tvg-name="中国天气" tvg-logo="https://github.com/feixuelinghu/feixue/raw/main/zgtq.png" group-title="数字付费",中国天气
 http://192.168.50.1:8012/udp/239.94.1.167:5140
-#EXTINF:-1 tvg-id="1983" tvg-name="游戏风云" tvg-logo="https://github.com/feixuelinghu/feixue/raw/main/yxfy.png" group-title="数字付费",游戏风云                                                                                                                                                            
-http://192.168.50.1:8012/udp/239.94.1.46:5140
-#EXTINF:-1 tvg-id="家庭理财" tvg-name="家庭理财" tvg-logo="https://github.com/feixuelinghu/feixue/raw/main/jtlc.png" group-title="数字付费",家庭理财                                                                                                                                                           
-http://192.168.50.1:8012/udp/239.94.1.50:5140
 #EXTINF:-1 tvg-id="华语影院" tvg-name="华语影院" tvg-logo="https://github.com/feixuelinghu/feixue/raw/main/BesTVHYYY.png" group-title="数字付费",华语影院
 http://192.168.50.1:8012/udp/239.94.1.22:5140
-#EXTINF:-1 tvg-id="戏曲精选" tvg-name="戏曲精选" tvg-logo="https://github.com/feixuelinghu/feixue/raw/main/BesTVXQJX.png" group-title="数字付费",戏曲精选                                                                                                                                                             
-http://192.168.50.1:8012/udp/239.94.1.37:5140
 #EXTINF:-1 tvg-id="星光院线" tvg-name="星光院线" tvg-logo="https://github.com/feixuelinghu/feixue/raw/main/BesTVXGYY.png" group-title="数字付费",星光院线
 http://192.168.50.1:8012/udp/239.94.1.23:5140
 #EXTINF:-1 tvg-id="全球大片" tvg-name="全球大片" tvg-logo="https://github.com/feixuelinghu/feixue/raw/main/BesTVQQDP.png" group-title="数字付费",全球大片
@@ -353,8 +325,6 @@ http://192.168.50.1:8012/udp/239.94.1.32:5140
 http://192.168.50.1:8012/udp/239.94.1.34:5140
 #EXTINF:-1 tvg-id="热门综艺" tvg-name="热门综艺" tvg-logo="https://github.com/feixuelinghu/feixue/raw/main/BesTVRMZY.png" group-title="数字付费",热门综艺                                                                                                                                                         
 http://192.168.50.1:8012/udp/239.94.1.35:5140
-#EXTINF:-1 tvg-id="85" tvg-name="电竞天堂" tvg-logo="https://github.com/feixuelinghu/feixue/raw/main/BesTVDJTT.png" group-title="数字付费",电竞天堂
-http://192.168.50.1:8012/udp/239.94.1.45:5140
 #EXTINF:-1 tvg-id="看天下精选" tvg-name="看天下精选" tvg-logo="https://github.com/feixuelinghu/feixue/raw/main/ktxjx.png" group-title="数字付费",看天下精选
 http://192.168.50.1:8012/udp/239.94.1.68:5140
 #EXTINF:-1 tvg-id="经典电影" tvg-name="华数经典电影" tvg-logo="https://github.com/feixuelinghu/feixue/raw/main/Jingdiandianying.png" group-title="数字付费",经典电影
@@ -365,30 +335,6 @@ http://192.168.50.1:8012/udp/239.94.1.25:5140
 http://192.168.50.1:8012/udp/239.94.1.33:5140
 #EXTINF:-1 tvg-id="魅力时尚" tvg-name="华数魅力时尚" tvg-logo="https://github.com/feixuelinghu/feixue/raw/main/Meilishishang.png" group-title="数字付费",魅力时尚                                                                                                                                                           
 http://192.168.50.1:8012/udp/239.94.1.39:5140
-#EXTINF:-1 tvg-id="音乐现场" tvg-name="音乐现场高清" tvg-logo="https://github.com/feixuelinghu/feixue/raw/main/yinyuexianchang.png" group-title="数字付费",音乐现场                                                                                                                                                           
-http://192.168.50.1:8012/udp/239.94.1.36:5140
-#EXTINF:-1 tvg-id="戏曲专区" tvg-name="戏曲专区" tvg-logo="https://github.com/feixuelinghu/feixue/raw/main/xiquzuanqu.png" group-title="数字付费",戏曲专区                                                                                                                                                             
-http://192.168.50.1:8012/udp/239.94.1.38:5140
-#EXTINF:-1 tvg-id="爱生活" tvg-name="爱生活" tvg-logo="https://github.com/feixuelinghu/feixue/raw/main/aishenghuo.png" group-title="数字付费",爱生活                                                                                                                                                             
-http://192.168.50.1:8012/udp/239.94.1.41:5140
-#EXTINF:-1 tvg-id="爱体育" tvg-name="爱体育" tvg-logo="https://github.com/feixuelinghu/feixue/raw/main/Aitiyu.png" group-title="数字付费",爱体育                                                                                                                                                             
-http://192.168.50.1:8012/udp/239.94.1.44:5140
-#EXTINF:-1 tvg-id="足球" tvg-name="足球" tvg-logo="https://github.com/feixuelinghu/feixue/raw/main/zuqiu.png" group-title="数字付费",足球                                                                                                                                                             
-http://192.168.50.1:8012/udp/239.94.1.47:5140
-#EXTINF:-1 tvg-id="红色影院" tvg-name="红色影院" tvg-logo="https://github.com/feixuelinghu/feixue/raw/main/Hongseyingyuan.png" group-title="数字付费",红色影院                                                                                                                                                            
-http://192.168.50.1:8012/udp/239.94.1.48:5140
-#EXTINF:-1 tvg-id="经典剧场" tvg-name="经典剧场" tvg-logo="https://github.com/feixuelinghu/feixue/raw/main/jingdianjuchang.png" group-title="数字付费",经典剧场                                                                                                                                                            
-http://192.168.50.1:8012/udp/239.94.1.49:5140
-#EXTINF:-1 tvg-id="墨宝" tvg-name="墨宝" tvg-logo="https://github.com/feixuelinghu/feixue/raw/main/mobao.png" group-title="数字付费",墨宝                                                                                                                                                             
-http://192.168.50.1:8012/udp/239.94.1.51:5140
-#EXTINF:-1 tvg-id="军事" tvg-name="军事" tvg-logo="https://github.com/feixuelinghu/feixue/raw/main/junshi.png" group-title="数字付费",军事                                                                                                                                                             
-http://192.168.50.1:8012/udp/239.94.1.52:5140
-#EXTINF:-1 tvg-id="解密" tvg-name="解密" tvg-logo="https://github.com/feixuelinghu/feixue/raw/main/jiemi.png" group-title="数字付费",解密                                                                                                                                                             
-http://192.168.50.1:8012/udp/239.94.1.53:5140
-#EXTINF:-1 tvg-id="地理" tvg-name="地理" tvg-logo="https://github.com/feixuelinghu/feixue/raw/main/dili.png" group-title="数字付费",地理                                                                                                                                                             
-http://192.168.50.1:8012/udp/239.94.1.54:5140
-#EXTINF:-1 tvg-id="收视指南" tvg-name="收视指南" tvg-logo="https://github.com/feixuelinghu/feixue/raw/main/shoushizhinan.png" group-title="数字付费",收视指南                                                                                                                                                             
-http://192.168.50.1:8012/udp/239.94.1.56:5140
 #EXTINF:-1 tvg-id="宜宾新闻" tvg-name="宜宾新闻" tvg-logo="https://github.com/feixuelinghu/feixue/raw/main/yibinxinwen.png" group-title="川内地方台",宜宾新闻综合频道
 http://192.168.50.1:8012/udp/239.94.0.161:5140
 #EXTINF:-1 tvg-id="宜宾公共" tvg-name="宜宾公共" tvg-logo="https://github.com/feixuelinghu/feixue/raw/main/yibingonggong.png" group-title="川内地方台",宜宾公共频道
